@@ -39,4 +39,45 @@ To clone, type:
 git clone url_of_your_repository
 ```
 
-# 3) 
+If this is the first time you clone your repository, it will be empty, except for a `README.md` file. You should then copy your project manually to the _folder on your computer where you did the clone_ (using the Windows Explorer on Windows, or the Finder on Mac).
+
+# 3) _Pull_ the latest commits from GitHub
+
+There might be some commits on GitHub that you do not have on your computer (might be the case if you work on two computers, i.e. with your teammate). To pull the latest commits from GitHub, type:
+
+```
+git pull origin master
+```
+
+# 4) _Pushing_ your changes to GitHub
+
+After working on your assignment, you should commit your changes, and push them to GitHub.
+
+First, find out which files were modified:
+```
+git status
+```
+
+Mark the modified files for inclusion in the next commit. Ideally, you should add each file individually, as there might some files that you might wish to exclude from the addition.
+
+To add a given file, 
+```
+git add file_to_add
+```
+
+To save some time, you can also mark all files for addition in one operation:
+```
+git add .
+```
+
+Then, commit your changes. This will create a new commit on your computer with all the changes you made.
+```
+git commit -m "Briefly describe the changes in a few words here"
+```
+
+Finally, push your new commit(s) to GitHub - `master` branch
+```
+git push origin master
+```
+
+When you keep working on your project, you should repeat the cycle add-commit-push - this section (#4)
