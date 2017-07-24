@@ -9,8 +9,10 @@ If not done already, please download and install GitBash, as you will need this 
 
 1) Setting up your name and email address
 
-```git config --global user.name "John Doe"
-git config --global user.email johndoe@example.com```
+```
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
+```
 
 # 2) Cloning your GitHub repository on your computer
 
