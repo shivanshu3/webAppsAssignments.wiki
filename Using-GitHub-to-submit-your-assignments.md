@@ -9,7 +9,7 @@ MacOSX and Linux users: the procedure will be different, but once installed, the
 
 *For all the following steps, you will use Git Bash, so please open it. You should see a console window.*
 
-1) Setting up your name and email address
+# 1) Setting up your name and email address
 
 You will need to do this only once. Git will tell you upon committing if it's not already done.
 
@@ -32,3 +32,11 @@ Helpful commands:
 
 Tip: you can press [Tab] to complete a directory or file name.
 
+To perform the clone, you need to find out the URL to your repository, on `www.github.com`. Open up the page corresponding to your repository, click on the "Clone or Download" button, and copy the link. The address should start with `https://github.com...`.
+
+To clone, type:
+```
+git clone url_of_your_repository
+```
+
+# 3) 
