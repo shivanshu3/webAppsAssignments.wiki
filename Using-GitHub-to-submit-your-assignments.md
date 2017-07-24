@@ -80,4 +80,47 @@ Finally, push your new commit(s) to GitHub - `master` branch
 git push origin master
 ```
 
+At this stage, you can check in your browser on `www.github.com` to see that your commit was properly propagated.
+
 When you keep working on your project, you should repeat the cycle add-commit-push - this section (#4)
+
+# 5) Submitting an assignment
+
+When working on your assignments, you typically work in the `master` branch, which is the default, general-purpose branch. As per our submission process, we ask that you submit to a specific branch, `assignment-X` (`X` being the assignment number, 1 to 4), as our tools will automatically extract your commits on that particular branch. *Please make sure that you respect this naming convention!*
+
+A branch will allow your work to be frozen in time, so that you can keep working towards your next assignment(s) in the `master` branch without impacting your submission for assignment `X`.
+
+To submit to branch `assignment-X`, _if you did not already create it_, you first have to create the branch `assignment-X` (don't forget to replace `X`!):
+```
+git branch assignment-X
+```
+
+Then, you need to tell Git to switch to that branch as the currently active one:
+```
+git checkout assignment-X
+```
+
+You then tell Git to push your commits to that specific branch:
+```
+git push -u origin assignment-X
+```
+
+Finally, you should revert to the `master` branch to continue your work:
+```
+git checkout master
+```
+
+Optional: to check your current local branches:
+```
+git branch
+```
+The currently active branch will be denoted by a `*`
+
+Optional: to check the branches that currently exist on GitHub.com:
+```
+git branch -r
+```
+
+You can also verify what your `assignment-X` branches contain online by browsing to `www.github.com`, opening your project, clicking on branches and looking at the contents of your `assignment-X` branches.
+
+_If you made last-minute changes (but *before the deadline*!)_ and you wish to push these latest changes to your `assignment-X` branch which already contains commits, then you simply need to go through this section (#5) again, but you need to omit the first command (i.e., `git branch assignment-X`), as the branch already does exist. Simply `checkout` that branch, push to it, and then get back to the master branch.
